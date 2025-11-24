@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+<style>
+
+    
+    .Formulario{
+        
+        color: rgb(3, 7, 2);
+        font-family: Arial, Helvetica, sans-serif;
+        width: 100%;    
+        justify-content: center;
+    }
+    form{
+        background-color: rgb(253, 29, 29);
+        color: rgb(1, 7, 7);
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-49%, -49%);
+        text-transform: uppercase;
+
+    }
+    .Entrada{
+        border: solid;
+        border-radius: 12px;
+        border-width: 2px;
+    }
+    #boton{
+        color: aqua;
+    }
+
+
+
+</style>
+
+</head>
+<body>
+
+    
+<div class="Formulario">
+  <form>
+    <label class="texto" for="Usuario">Nombre usuario: </label>
+    <input class="Entrada" id="Usuario" type="text" name="usuario" required>
+    <br>
+
+    <label class="texto" for="Gmail">Gmail: </label>
+    <input class="Entrada" id="Gmail" type="email" name="gmail" required>
+    <br>
+
+    <label class="DNI" for="DNI">DNI: </label>
+    <input class="Entrada" id="DNI" type="text" name="dni" maxlength="9" pattern="[0-9]{8}[A-Za-z]{1}" required>
+    <br>
+
+    <label class="Contraseña" for="Contraseña">Contraseña: </label>
+    <input class="Entrada" id="Contraseña" type="password" name="Contraseña" required>
+    <br>
+    <label class="ConfirmaContra" for="ConfirmaContra">Confirma Contrasenia: </label>
+    <input class="Entrada" id="ConfirmaContra" type="password" name="ConfirmaContra" required>
+    <br>
+    <button id="boton" class="Entrada" type="submit">Enviar formulario</button>
+    <button class="Entrada" type="reset">Reiniciar formulario</button>
+  </form>
+</div>   
+</body>
+</html>

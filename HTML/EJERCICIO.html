@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+
+            
+            .Tabla{
+                border: solid black 1px; width: 70%; border-collapse: collapse;
+            }
+
+            .c1,.c2,.c3{
+                border: solid black 1px; border-collapse: collapse;
+            }
+            
+
+            .c11{
+                border: solid black 1px; border-collapse: collapse; background-color: black;
+            }
+            .c22{
+                border: solid black 1px; border-collapse: collapse; background-color: rgb(240, 240, 109);
+            }
+            .c33{
+                border: solid black 1px; border-collapse: collapse; background-color: rgb(221, 99, 99);
+            }
+
+            .c111{
+                 border: solid #000000 1px; border-collapse: collapse; background-color: rgb(9, 49, 43);
+                text-align: left;
+                }
+            .c222,.c333{
+                border: solid black 1px; border-collapse: collapse; background-color: rgb(161, 235, 238);
+            }
+            
+            th, td , tr{
+                font-family: Arial, Helvetica, sans-serif;
+                text-align: left;
+            
+                padding: 8px;
+            } 
+            .L1{
+                background-color: #000000;
+            }
+            .L2{
+                background-color: #4c0363;
+                
+            }
+            .Name{
+                background-color: pink;
+                text-align: center;
+                border: solid black 1px; border-collapse: collapse;
+            }
+            .Apellido{
+                text-align: center;
+                border: solid black 1px; border-collapse: collapse;
+            }
+            .Edad{
+                text-align: center;
+                border: solid black 1px; border-collapse: collapse;
+            }
+            .C4{
+                background-color: #8d39a7;
+                text-align: right;
+                 border: solid black 1px; border-collapse: collapse;
+            } .C5{
+                background-color: #893da0;
+                text-align: right;
+                 border: solid black 1px; border-collapse: collapse;
+            } .C6 {
+                background-color: #541168;
+                text-align: right;
+                 border: solid black 1px; border-collapse: collapse;
+            }
+
+            .formatoR{
+                background-color: darkgray;
+                border-style: dashed;
+                border-collapse: collapse;
+                border-color: red;
+
+            } 
+        </style>
+    </head>
+
+    <body>
+
+        <table class="Tabla"> 
+            <tr>
+                <th class="c1">Nombre</th>
+                <th class="c2">Apellido</th>
+                <th class="c3">Edad</th>
+            </tr>
+
+            <tr>
+                <td class="c1">Julio</td>
+                <td class="c2">Gomez</td>
+                <td class="c3">50</td>
+            </tr>
+
+            <tr>
+                <td class="c1">Eva</td>
+                <td class="c2">Jimenez</td>
+                <td class="c3"> 94 </td>
+            </tr>
+
+            <tr>
+                <td class="c1"> Juan</td>
+                <td class="c2"> Diaz</td>
+                <td class="c3"> 80</td>
+            </tr>
+        </table>
+        <br>
+
+        <table class="Tabla"> 
+            <tr>
+                <th style="color: white;" class="c11">Nombre</th>
+                <th style="color: white;" class="c11">Apellido</th>
+                <th style="color: white;" class="c11">Edad</th>
+            </tr>
+
+            <tr>
+                <td class="c22">Julio</td>
+                <td class="c22">Gomez</td>
+                <td class="c22">50</td>
+            </tr>
+
+            <tr>
+                <td class="c33">Eva</td>
+                <td class="c33">Jimenez</td>
+                <td class="c33"> 94 </td>
+            </tr>
+
+            <tr>
+                <td class="c22"> Juan</td>
+                <td class="c22"> Diaz</td>
+                <td class="c22"> 80</td>
+            </tr>
+        </table>
+
+        <br>
+        <table class="Tabla"> 
+            <tr>
+                <th colspan="3" style=" background-color: rgb(9, 49, 43); text-align: left; color: white;">Datos</th>
+
+            </tr>
+            <tr>
+                <th style="color: white;" class="c111">Nombre</th>
+                <th style="color: white;" class="c111">Apellido</th>
+                <th style="color: white;" class="c111">Edad</th>
+            </tr>
+
+            <tr>
+                <td class="c222">Julio</td>
+                <td class="c222">Gomez</td>
+                <td class="c222">50</td>
+            </tr>
+
+            <tr>
+                <td class="c333">Eva</td>
+                <td class="c333">Jimenez</td>
+                <td class="c333"> 94 </td>
+            </tr>
+
+            <tr>
+                <td class="c222"> Juan</td>
+                <td class="c222"> Diaz</td>
+                <td class="c222" rowspan="2"> 80</td>
+            </tr>
+
+            <tr>
+                <td class="c222">Miguel</td>
+                <td class="c222">Lopez</td>
+                
+            </tr>
+        </table>
+        <br>
+        <table class="Tabla"> 
+            
+            <tr>
+                <th style="color: rgb(240, 187, 231); text-align: center;" class="L1">Nombre</th>
+                <th style="color: rgb(240, 187, 231); text-align: center" class="L1">Apellido</th>
+                <th style="color: rgb(240, 187, 231); text-align: center" class="L1">Edad</th>
+            </tr>
+
+            <tr>
+                <td class="Name">Julio</td>
+                <td class="Apellido">Gomez</td>
+                <td class="Edad">50</td>
+            </tr>
+
+            <tr>
+                <td class="Name">Eva</td>
+                <td class="Apellido">Jimenez</td>
+                <td class="Edad"> 94 </td>
+            </tr>
+
+            <tr>
+                <td class="Name"> Juan</td>
+                <td class="Apellido"> Diaz</td>
+                <td class="Edad" rowspan="2"> 80</td>
+            </tr>
+
+            
+        </table>
+        
+        <br>
+
+        <table class="Tabla"> 
+            
+            <tr>
+                <th style="color: rgb(238, 233, 237); text-align: center;" class="L2">Nombre</th>
+                <th style="color: rgb(227, 226, 228); text-align: center" class="L2">Apellido</th>
+                <th style="color: rgb(231, 229, 231); text-align: center" class="L2">Edad</th>
+            </tr>
+
+            <tr>
+                <td class="C4">Julio</td>
+                <td class="C5">Gomez</td>
+                <td class="C6">50</td>
+            </tr>
+
+            <tr>
+                <td class="C4">Eva</td>
+                <td class="C5">Jimenez</td>
+                <td class="C6"> 94 </td>
+            </tr>
+
+            <tr>
+                <td class="C4"> Juan</td>
+                <td class="C5"> Diaz</td>
+                <td class="C6" rowspan="2"> 80</td>
+            </tr>
+
+            
+        </table>
+    
+        <table style="width: 100%;">
+            <tr>
+                <th colspan="4"> 13 volcanes alrededor del mundo que podrian entrar en erupcion en cualquier momento</th>
+            </tr>
+            <tr>
+                <td> Nombre</td>
+                <td>Localizacion</td>
+                <td>Ultima erupcion</td>
+                <td>Altura</td>
+            </tr>
+            <tr>
+                <td> Monte Paekfu</td>
+                <td class="formatoR">Ecuador</td>
+                <td class="formatoR">946 d.C</td>
+                <td class="formatoR">2744 m</td>
+            </tr>
+            <tr>
+                <td> </td>
+                <td class="formatoR">Localizacion</td>
+                <td class="formatoR">Ultima erupcion</td>
+                <td class="formatoR">Altura</td>
+            </tr>
+            <tr>
+                <td> Nombre</td>
+                <td class="formatoR">Localizacion</td>
+                <td class="formatoR">Ultima erupcion</td>
+                <td class="formatoR">Altura</td>
+            </tr>
+            <tr>
+                <td> Nombre</td>
+                <td class="formatoR">Localizacion</td>
+                <
+                <td class="formatoR">Altura</td>
+            </tr>
+            <tr>
+                <td> Nombre</td>
+                <td class="formatoR">Localizacion</td>
+                
+                <td class="formatoR">Altura</td>
+            </tr>
+            <tr>
+                <td> Nombre</td>
+                <td class="formatoR">Localizacion</td>
+                <td class="formatoR" drowspan="6"> en curso</td>
+                <td class="formatoR">Altura</td>
+            </tr>
+            <tr>
+                <td> Nombre</td>
+                <td class="formatoR">Localizacion</td>
+                
+                <td class="formatoR">Altura</td>
+            </tr>
+            <tr>
+                <td> Nombre</td>
+                <td class="formatoR">Localizacion</td>
+                
+                <td class="formatoR">Altura</td>
+            </tr>
+            <tr>
+                <td> Nombre</td>
+                <td class="formatoR">Localizacion</td>
+                
+                <td class="formatoR">Altura</td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+
+
+
+        </table>
+
+    </body>
+</html>

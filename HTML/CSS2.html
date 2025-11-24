@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+		<style>
+			*{
+padding: 0px;
+box-sizing:border-box;}
+
+
+body{
+ background-color: #8eb1e1;
+    background-size: cover;        /* Hace que la imagen cubra toda la pantalla */
+    background-position: center;    /* Centra la imagen */
+    background-repeat: no-repeat;  /* Evita que se repita */
+    height: 10vh;  
+    background-attachment: fixed;
+    
+}
+.caja {
+
+    background: #eeeeee0f;
+    border: 2px solid;
+    padding: 20px;
+    margin: 40px auto;
+    width: 80%;
+    color: #ded5d5;
+    font-family: Consolas, monospace;
+    border-radius: 8px;
+    display: auto;
+    
+}
+
+
+.caja h1 {
+    color: #deeded;
+}
+
+p {
+    margin-left:10px;
+    margin-bottom:5px;
+    color: #c4c4c4;
+    line-height: 1.4;
+}
+
+.container {
+
+    padding: 0px;
+    margin: 40px auto;
+    width: 80%;
+}
+
+
+.contenedor {
+ 
+    background: #000000;
+    border: 2px solid #e2e2e2;
+    padding: 20px;
+    margin: 40px auto;
+    width: 80%;
+    font-family: Consolas, monospace;
+    border-radius: 8px;
+
+	display:flex;
+	align-items:flex-start;
+
+}
+.derecha {
+	margin:0px;
+	padding:0px;
+	float:right;
+	width:40%;
+    margin-bottom: 10px;
+}
+
+.izquierda{
+	margin:0px;
+	padding:0px;
+	float:left;
+	width:40%;
+     margin-bottom: 10px;
+}
+
+
+
+
+
+
+
+
+
+		</style>
+        <title>Ejercicio de Cajas</title>
+ 
+    </head>
+    <body>
+    
+        <h1 class="caja" >El modelo de cajas </h1>
+        <p class="caja">Los elementos de un documentpo HTML son considerados como una caja 		
+        rectangualar 	
+	invisible al usuario y en la que se pueden aplicar ciertas propiedades para ubicar los 	
+	elementos respecto a otros </p>
+       
+       <div class="contenedor">
+		<img src="caja.png" alt="no" >
+		<div class="caja2">
+			<p>margin: margen exterior que separa la caja del elemento de las demás. 	
+			argin-left.</p>
+			<p>padding: margen interno o relleno, que se aplica del borde hacia 
+			adentro. Se puede usar de forma independiente también con padding-top, 
+			padding-right, padding-
+			bottom y padding-left. Un truco para centrar cajas dentro de su contenedor 
+			es asignar el valor auto 
+			a la derecha y a la izquierda.</p>
+			<p>background-color: para asignar un color de fondo a la caja.</p>
+			<p>background-image: Para asignar una imagen de fondo a la caja mediante el 	
+			valor url("imagen.jpg"), siendo imagen.jpg la ubicación del archivo de la 
+			imagen que queramos utilizar.
+			border: con esta propiedad podemos especificar el grosor, el tipo 
+			de línea y el color del borde.</p>
+			<p>overflow: Con esta propiedad especificamos los que ocurre cuando el 			 			
+			no cabe en la caja. Los posibles valores son: visible, hidden, scroll y 
+			auto.</p>
+			<p></p>
+		</div>
+	</div>
+	
+	<h2 class="caja">Tipos de cajas.</h2>
+	<p class="caja">Podemos diferenciar dos tipos de elementos HTML en función de cómo se 
+	representan en pantalla, en bloque (block) o en línea (inline).
+	Block
+	</p>
+	
+	<div class="container">
+		<div class="izquierda caja">
+			<h3>Block</h3>
+			<p style="overflow: scroll; height:90px;">Los bloques ocupan todo el ancho de pantalla y siempre comienzan en una línea nueva. Estos elementos pueden contener a otros elementos de bloque o en línea y su altura varía en función de su  contenido. Ejemplos son div, h1-h6, ol, p, table o li. Podemos especificar su tamaño en pantalla mediante CSS.</p>
+		</div >
+		<div class="derecha caja">
+			<h3>Incline</h3>
+			<p style="overflow: scroll; max-height: 90px;">Ocupan el espacio de su contenido, no tienen por qué comenzar en una nueva línea, sólo pueden contener a otros elementos en línea y sus dimensiones no se pueden especificar mediante CSS. Ejemplos: a, br, img, span, …</p>
+		</div>
+		<div class="izquierda caja abajo">
+			<h3>Float</h3>
+			<p>Es una propiedad que puede tomar (entre otros) los valores right y left haciendo que un elemento flote hacia el lado indicado de su contenedor. Cuando un elemento flota, deja el hueco que ocupaba y otro puede ocupar su ubicación anterior. <br/>
+<br> Si otros elementos flotan hacia una misma dirección en el mismo contenedor, entonces sí respetan el orden y posiciones y no se solapan. <br>
+<br>Si flotamos varios elementos hacia la derecha, aparecerán colocados en orden inverso. <br><br>
+El uso original para el que se creó esta propiedad fue para la colocación de texto alrededor de una imagen en un artículo de un blog. A pesar de ello, durante mucho tiempo se ha empleado para maquetar las estructuras de las páginas web.</p> class="izquierda caja ">
+
+
+		</div>
+		<div class="derecha caja abajo">
+			<h3>Clear</h3>
+			<p>Es una propiedad que sirve para evitar que un elemento tenga a sus lados algún elemento flotante pasándolo a la siguiente línea o hueco en el flujo del documento. Podemos asignarle los valores left, right o both para especificar que lado debe quedar vacío, both implica ambos lados.
+				El modelo de cajas.</p>
+		</div>
+	</div>
+        
+    </body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+    
+    body{
+    
+        background-image: url(Imagenes/night-sky-colorful-beautiful-clouds-mountain-valley-digital-art-608@1@k-thumb.webp);
+        color: aliceblue;
+    }
+    #titulo{
+        display: flex;
+        border: 0px;
+        border-radius: 10px;
+        background-color: gray;
+    }
+    #texto1{
+       font-size:large;
+       color: black;
+    }
+    img{
+        padding: 10px;
+    }
+    
+    #contenedorPadre {
+    position: absolute;
+    top: 120px;
+    left: 10px;
+    right: 10px; 
+    
+    border-radius: 10px;
+    display: flex;
+    background-color: rgb(222, 237, 111);
+    padding: 10px;
+    height: auto; 
+}
+ #contenedor2 {
+    content: ;
+    overflow: auto;
+    top: 50 %;
+    right: 55%;
+    width: 40%;
+    border-radius: 10px;
+    
+    background-color: rgb(222, 237, 111);
+    
+    height: 50px; 
+    align-items: center;
+ }
+  #contenedor3 {
+    position: absolute;
+    top: 50%;
+    left: 55%;
+    overflow: auto;
+    width: 40%;
+    border-radius: 10px;
+    display: flex;
+    background-color: rgb(222, 237, 111);
+    padding: 10px;
+    height: auto; 
+ }
+ #contenedor3 a{
+    
+ }
+ .titulo{
+    background-color: rgb(0, 0, 0, 0.7);
+ }
+
+#TITULO2 {
+    display: flex;
+    margin-top: 340px; 
+}
+.texto{
+    color: black;
+
+}
+</style>
+
+</head>
+
+<body>
+
+<div><h1 id="titulo">El modelo de cajas. </h1></div>
+<div><a>Los elementos de un documento HTML son considerados como una caja rectangular invisble al usuario y en la que se pueden aplicar ciertas propiedades para ubicar los elementos respecto a otros. </a></div>
+<br>
+
+
+<div id="contenedorPadre">
+    <img src="Imagenes/Captura desde 2025-11-24 12-53-46.png" alt="">
+    <a id="texto1">margin: margen exterior que separa la caja del elemento de las demás. Podemos especificarlos de forma independiente mediante margin-top, margin-right, margin-bottom y margin-left.
+
+        <br><br>padding: margen interno o relleno, que se aplica del borde hacia adentro. Se puede usar de forma independiente también con padding-top, padding-right, padding-bottom y padding-left. Un truco para centrar cajas dentro de su contenedor es asignar el valor auto a la derecha y a la izquierda.
+
+        <br><br>background-color: para asignar un color de fondo a la caja.
+
+        <br><br>background-image: Para asignar una imagen de fondo a la caja mediante el valor url("imagen.jpg"), siendo imagen.jpg la ubicación del archivo de la imagen que queramos utilizar.
+
+        <br><br>border: con esta propiedad podemos especificar el grosor, el tipo de línea y el color del borde.
+
+        <br><br>overflow: Con esta propiedad especificamos lo que ocurre cuando el contenido no cabe en la caja. Los posibles valores son: visible, hidden, scroll y auto.
+
+        </a>
+</div>
+
+<div id="TITULO2"> <h1 id="titulo">El modelo de cajas. </h1></div>
+
+<div  id="contenedor2">
+    <h1 class="titulo">Block</h1>
+    <p>ewadawdawddawdawdadawdawda</p>
+</div>
+
+<div id="contenedor3">
+    <h1 class = "titulo">Inline</h1> 
+    <a class="texto"> El espacio de su contenido, no tienen por qué comenzar en una nueva línea, sólo pueden contener a otros elementos en línea y sus dimensiones no se pueden especificar mediante CSS. Ejemplos: a, br, img, span, …</a>
+</div>
+<br>
+
+
+</body>
+
+
+
+</html>

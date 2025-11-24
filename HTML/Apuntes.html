@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo Mejorado</title>
+    <style>
+        /* Estilos base del documento */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #32626e 0%, #2c5364 100%);
+            color: #f0f8ff;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        /* Contenedor principal para centrar el contenido */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            backdrop-filter: blur(10px);
+        }
+
+        /* Estilos para encabezados */
+        h1 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 25px;
+            padding: 15px;
+            background: rgba(102, 51, 153, 0.7);
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        h1 i {
+            color: #ffd700;
+        }
+
+        /* Estilos para párrafos */
+        p {
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+            text-align: justify;
+            border-left: 4px solid rebeccapurple;
+        }
+
+        /* Estilos para imágenes */
+        img {
+            display: block;
+            margin: 20px auto;
+            max-width: 300px;
+            width: 100%;
+            height: auto;
+            border: 5px solid rebeccapurple;
+            border-radius: 54%;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+        }
+
+        /* Estilos para listas */
+        ol, ul {
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 20px 20px 20px 40px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        li {
+            margin-bottom: 10px;
+            padding: 8px;
+            transition: all 0.3s ease;
+        }
+
+        li:hover {
+            background-color: rgba(102, 51, 153, 0.3);
+            border-radius: 5px;
+            transform: translateX(5px);
+        }
+
+        /* Estilos para enlaces */
+        a {
+            color: #7fffd4;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            padding: 5px 10px;
+            border-radius: 5px;
+            display: inline-block;
+            margin: 5px 0;
+        }
+
+        a:hover {
+            background-color: rgba(102, 51, 153, 0.5);
+            color: #fff;
+            text-decoration: underline;
+            transform: translateY(-2px);
+        }
+
+        /* Enlace especial para volver atrás */
+        a[href="Alineaciones probables.html"] {
+            background-color: rebeccapurple;
+            color: white;
+            padding: 10px 20px;
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+        }
+
+        /* Estilos para elementos de texto */
+        b, i, u {
+            padding: 2px 5px;
+            border-radius: 3px;
+            margin: 0 2px;
+        }
+
+        b {
+            background-color: rgba(255, 215, 0, 0.2);
+        }
+
+        i {
+            background-color: rgba(102, 51, 153, 0.2);
+            font-style: italic;
+        }
+
+        u {
+            background-color: rgba(0, 255, 255, 0.2);
+            text-decoration: underline;
+        }
+
+        /* Línea horizontal */
+        hr {
+            border: none;
+            height: 2px;
+            background: linear-gradient(to right, transparent, rebeccapurple, transparent);
+            margin: 30px 0;
+        }
+
+        /* Estilos para enlaces externos */
+        a[href^="https://"] {
+            background-color: rgba(0, 100, 0, 0.3);
+            border-left: 3px solid #32cd32;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            p {
+                padding: 15px;
+            }
+            
+            img {
+                max-width: 250px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1><i>Esto es un ejemplo</i></h1>
+        <a href="Alineaciones probables.html">PULSE AQUÍ PARA VOLVER ATRÁS</a>
+        
+        <p>
+            ¿Qué es Descript?
+            Descript es un software de edición de audio y video todo en uno que ofrece una gran cantidad de funciones destinadas a simplificar y mejorar el proceso de edición. Su característica destacada es la capacidad de transcribir archivos de audio y video con notable precisión. Al convertir las palabras habladas en texto, Descript permite a los usuarios editar su contenido tan fácilmente como editar un documento de texto. Esto es un cambio de juego para podcasters y editores de video que desean agilizar sus procesos de edición.
+        </p>
+        
+        <hr>
+        
+        <img id="1" src="https://i.pinimg.com/1200x/12/d0/5c/12d05ce686bb84bebfc158c88ff0ec3a.jpg" alt="Imagen de ejemplo">
+        
+        <br>
+        
+        <b>negrita</b>
+        <i>cursiva</i>
+        <u>Subrayar</u>
+        
+        <b><a>buenas noches</a></b>
+
+        <ol>
+            <li>Lista</li>
+            <li>Lista</li>
+            <li>Lista</li>
+            <li>Lista</li>
+        </ol>
+
+        <ul>
+            <li>Gabriela</li>
+            <li>Juan</li>
+            <li>Borja</li>
+        </ul>
+        
+        <a href="https://creately.com/guides/er-diagrams-tutorial/?authuser=0">ENLACE</a>
+        <a href="https://www.xn--clinicaluisbaos-brb.es/wp-login.php?redirect_to=https%3A%2F%2Fwww.xn--clinicaluisbaos-brb.es%2Fwp-admin%2F&reauth=1">ENLACE2</a>
+    </div>
+</body>
+</html>
